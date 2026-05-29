@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Divider Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="header">
+    <div>
+      <h1>⚽ Team Divider Pro</h1>
+      <p>Drag & drop players into teams manually</p>
+    </div>
+
+    <button id="darkModeBtn" class="secondary-btn">
+      🌙 Dark Mode
+    </button>
+  </header>
+
+  <section class="setup-card">
+
+    <textarea
+      id="playerInput"
+      placeholder="Paste player names here (one player per line)"
+    ></textarea>
+
+    <div class="toolbar">
+
+      <div class="left-toolbar">
+        <input
+          type="number"
+          id="teamCount"
+          min="2"
+          max="20"
+          value="4"
+        >
+
+        <button id="createTeamsBtn">
+          Create Teams
+        </button>
+
+        <button id="resetBtn" class="danger-btn">
+          Reset
+        </button>
+      </div>
+
+      <div class="right-toolbar">
+
+        <button id="addPlayerBtn" class="secondary-btn">
+          + Add Player
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="layout">
+
+    <div class="pool-card">
+
+      <div class="card-header">
+        <h2>Player Pool</h2>
+        <span id="poolCount">0 Players</span>
+      </div>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search player..."
+        style="width:100%; margin-top:12px;"
+      >
+
+      <div
+        id="playerPool"
+        class="player-list drop-zone"
+      ></div>
+
+    </div>
+
+    <div class="teams-wrapper">
+
+      <div id="teamsContainer" class="teams-grid"></div>
+
+    </div>
+
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
